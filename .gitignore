@@ -1,0 +1,30 @@
+cat > .gitignore <<'EOF'
+# Datasets
+data/
+datasets/
+*.csv
+*.xls
+*.xlsx
+*.zip
+*.parquet
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ML artifacts
+*.pkl
+*.joblib
+catboost_info/
+
+# Credentials
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+EOF
